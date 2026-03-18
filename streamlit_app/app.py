@@ -7,6 +7,7 @@ import streamlit as st
 import pickle
 import pandas as pd
 import numpy as np
+import os
 
 # ── Page config ───────────────────────────────────────────────────────────────
 st.set_page_config(
@@ -18,7 +19,10 @@ st.set_page_config(
 # ── Load model ────────────────────────────────────────────────────────────────
 @st.cache_resource
 def load_model():
-    with open('models/yes_bank_ridge_model.pkl', 'rb') as f:
+    BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    model_path = os.path.join(BASE_DIR, 'models', 'yes_bank_ridge_model.pkl')
+
+    with open(model_path, 'rb') as f:
         return pickle.load(f)
 
 artifacts    = load_model()
