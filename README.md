@@ -124,8 +124,8 @@ streamlit run streamlit_app/app.py
 
 ## 👤 Author
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: [@Shivu7889](https://github.com/Shivu7889)
+- LinkedIn: [Shivam](https://linkedin.com/in/shivu7889)
 
 ---
 
